@@ -32,14 +32,15 @@ project-root/
 |    |-logistic_regression.py
 |    |-KNN.py
 |    |- ...
-|- CIFAR-10        #图像分类数据集
+|-CIFAR-10        #图像分类数据集
 |    |- ...
-|- IMDb            #英文情感分析数据集
+|-IMDb            #英文情感分析数据集
 |    |- ...
-|- THUCNews        # 中文新闻分类数据集
+|-THUCNews        # 中文新闻分类数据集
 |    |- ...
 |
-|- README.md
+|-ref        # 参考
+|-README.md
 |- ...
 
 ```
