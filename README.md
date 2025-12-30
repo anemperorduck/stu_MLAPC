@@ -30,13 +30,8 @@ project-root/
 |		|-F1_score
 |	|-config	# 模型配置文件
 |	|-logistic_regression.py
-|	|-SVM.py
-|	|-decision_tree.py
-|	|-random_forest.py
 |	|-KNN.py
-|	|-NB_Guassian.py
-|	|-CNN.py
-|	|-MLP.py
+|       |- ...
 |- CIFAR-10        #图像分类数据集
 |	|- ...
 |- IMDb            #英文情感分析数据集
