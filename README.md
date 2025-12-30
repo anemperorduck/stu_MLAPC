@@ -12,6 +12,43 @@
 - Recall 召回率
 - F1_score
 
+## 目录结构
+~~~
+```
+project-root/
+|-MINIST		# 手写数字识别数据集
+|	|-data		# 存储原数据集或预处理数据集
+|	|-models	# 存储的模型
+|	|-utils		# 工具类
+|	|-plot		# 性能指标图示
+|		|-Accuracy
+|		|	|-accuracy_LR.jpg
+|		|	|-accuracy_SVM.jpg
+|		|	|- ...
+|		|-Precision
+|		|-Recall
+|		|-F1_score
+|	|-config	# 模型配置文件
+|	|-logistic_regression.py
+|	|-SVM.py
+|	|-decision_tree.py
+|	|-random_forest.py
+|	|-KNN.py
+|	|-NB_Guassian.py
+|	|-CNN.py
+|	|-MLP.py
+|- CIFAR-10        #图像分类
+|	|- ...
+|- IMDb            #英文情感分析
+|	|- ...
+|- THUCNews        # 中文新闻分类
+|	|- ...
+|
+|- README.md
+|- ...
+
+```
+~~~
 
 ## 分类性能指标详解
 ### 混淆矩阵基础
