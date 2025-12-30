@@ -26,10 +26,10 @@ FN & TN
 $$
 
 其中：
-- **TP (True Positive)**: 真阳性，实际为正类，预测为正类
-- **TN (True Negative)**: 真阴性，实际为负类，预测为负类
-- **FP (False Positive)**: 假阳性，实际为负类，预测为正类（Type I error）
-- **FN (False Negative)**: 假阴性，实际为正类，预测为负类（Type II error）
+- **TP (True Positive)**: 真阳性，实际为正类，预测为正类 —— 预测为真，实际也为真
+- **TN (True Negative)**: 真阴性，实际为负类，预测为负类 —— 预测为假，实际也为假
+- **FP (False Positive)**: 假阳性，实际为负类，预测为正类 —— 预测为真，实际却为假的（Type I error）
+- **FN (False Negative)**: 假阴性，实际为正类，预测为负类 —— 预测为假，实际却为真的（Type II error）
 
 ### 准确率 (Accuracy)
 
@@ -83,7 +83,7 @@ $$
 
 ### 多分类问题
 
-对于多分类问题，这些指标可以通过以下方式计算：
+对于多分类问题，可用以下指标进行计算：
 
 #### 宏平均 (Macro-averaging)
 对每个类别的指标单独计算，然后取算术平均：
