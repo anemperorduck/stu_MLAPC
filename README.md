@@ -37,11 +37,11 @@ project-root/
 |	|-NB_Guassian.py
 |	|-CNN.py
 |	|-MLP.py
-|- CIFAR-10        #图像分类
+|- CIFAR-10        #图像分类数据集
 |	|- ...
-|- IMDb            #英文情感分析
+|- IMDb            #英文情感分析数据集
 |	|- ...
-|- THUCNews        # 中文新闻分类
+|- THUCNews        # 中文新闻分类数据集
 |	|- ...
 |
 |- README.md
