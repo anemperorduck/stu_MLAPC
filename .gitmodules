@@ -1,0 +1,3 @@
+[submodule "ref/alg_KNN"]
+	path = ref/alg_KNN
+	url  = https://gitee.com/anemprorduck/stu_-mlapc
