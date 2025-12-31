@@ -16,29 +16,27 @@
 ~~~
 ```
 project-root/
-|-MINIST		# 手写数字识别数据集
-|    |-data		# 存储原数据集或预处理数据集
-|    |-models	# 模型存储
-|    |-utils		# 工具类
-|    |-plot		# 性能指标图示
-|        |-Accuracy
-|            |-accuracy_LR.jpg
-|            |-accuracy_SVM.jpg
-|            |- ...
-|        |-Precision
-|        |-Recall
-|        |-F1_score
-|    |-config	# 模型配置文件
-|    |-logistic_regression.py
-|    |-KNN.py
-|    |- ...
-|-CIFAR-10        #图像分类数据集
-|    |- ...
-|-IMDb            #英文情感分析数据集
-|    |- ...
-|-THUCNews        # 中文新闻分类数据集
-|    |- ...
-|
+|-data        # 数据集
+|    |-MNIST       # 手写数字识别
+|    |-CIFAR-10    # 图像分类
+|    |-IMDb        # 英文情感分析
+|    |-THUCNews    # 中文新闻分类数据集
+|-logistic_regression
+|    |-model
+|    |-config
+|    |-plot_img
+|    |-data_process
+|    |-train.py 
+|    |-predict.py
+|    |-visualization.py
+|    |-...
+|-KNN
+|-decision_tree
+|-NB_Guassian
+|-random_forest
+|-CNN
+|-SVM
+|-MLP
 |-ref        # 参考
 |-README.md
 |- ...
